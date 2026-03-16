@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects – Khethani Dagada</title>
+<meta name="description" content="Software projects built by Khethani Dagada including web clones and application systems.">
+<link rel="stylesheet" href="shared.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body {
+    background-color: #02020f; 
+    font-family: Arial, sans-serif;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    padding: 1rem;
+    background-color: #02020f;
+    border-radius: 8px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+}
+
+nav a.active {
+    color: #fff;
+}
+
+.projects-grid {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(1, 1fr); 
+    padding: 2rem 0;
+}
+
+@media (min-width: 768px) { 
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 992px) { 
+    .projects-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.project-img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain; 
+    background-color: #02020f; 
+    padding: 10px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.card-footer a {
+    text-decoration: none;
+}
+</style>
+</head>
+<body>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="projects.html" class="active">Projects</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+<div class="container mt-5">
+<h2 class="mb-4 text-white">My Projects</h2>
+
+<div class="projects-grid">
+
+<!-- TESLA CLONE -->
+<div class="card h-100 shadow">
+<img src="https://images.seeklogo.com/logo-png/32/1/tesla-logo-png_seeklogo-329764.png" 
+     class="card-img-top project-img" alt="Tesla Website Clone">
+<div class="card-body">
+<h5 class="card-title">Tesla Website Clone</h5>
+<p class="text-muted small">Built with HTML & CSS</p>
+</div>
+<div class="card-footer bg-white border-0 d-flex justify-content-between">
+<a href="https://phenomenal-licorice-e17459.netlify.app/" class="btn btn-primary btn-sm">View Website</a>
+<a href="https://github.com/Khethaniii/Zaio-assessments/blob/main/Zaio/index.html" class="btn btn-outline-dark btn-sm">&lt;/&gt;</a>
+</div>
+</div>
+
+<!-- NETFLIX CLONE -->
+<div class="card h-100 shadow">
+<img src="https://www.bing.com/th/id/OIP.Ko2MIOzzDlWu8a_1Xo8UAQHaEK?w=227&h=211&c=8&rs=1&qlt=90&o=6&pid=3.1&rm=2"
+     class="card-img-top project-img" alt="Netflix Website Clone">
+<div class="card-body">
+<h5 class="card-title">Netflix Landing Page</h5>
+<p class="text-muted small">Built with HTML, CSS & Bootstrap</p>
+</div>
+<div class="card-footer bg-white border-0 d-flex justify-content-between">
+<a href="https://netflikses.netlify.app/" class="btn btn-primary btn-sm">View Website</a>
+<a href="https://github.com/Khethaniii/netfliks/blob/main/netflix-landing/index.html" class="btn btn-outline-dark btn-sm">&lt;/&gt;</a>
+</div>
+</div>
+
+<!-- YOUTUBE CLONE -->
+<div class="card h-100 shadow">
+<img src="https://www.bing.com/th/id/OIP.Y6P1GkxkEoLoIRsS1wMZiwHaFj?w=255&h=211&c=8&rs=1&qlt=90&o=6&pid=3.1&rm=2"
+     class="card-img-top project-img" alt="YouTube Interface Clone">
+<div class="card-body">
+<h5 class="card-title">YouTube UI Clone</h5>
+<p class="text-muted small">Built with HTML & CSS Grid</p>
+</div>
+<div class="card-footer bg-white border-0 d-flex justify-content-between">
+<a href="https://youtwobs.netlify.app/" class="btn btn-primary btn-sm">View Website</a>
+<a href="https://github.com/Khethaniii/youtwobs/blob/main/index.html" class="btn btn-outline-dark btn-sm">&lt;/&gt;</a>
+</div>
+</div>
+
+<!-- KOTA ORDER HUB -->
+<div class="card h-100 shadow">
+<img src="https://www.bing.com/th/id/OIP.6FZIAC8wvafVM1sKP3mxvQHaEo?w=270&h=211&c=8&rs=1&qlt=90&o=6&pid=3.1&rm=2"
+     class="card-img-top project-img" alt="Kota Order Hub food ordering system">
+<div class="card-body">
+<h5 class="card-title">FlySafair</h5>
+<p class="text-muted small">Built with HTML & CSS</p>
+</div>
+<div class="card-footer bg-white border-0 d-flex justify-content-between">
+<a href="#" class="btn btn-primary btn-sm">View Website</a>
+<a href="#" class="btn btn-outline-dark btn-sm" target="_blank">&lt;/&gt;</a>
+</div>
+</div>
+
+<!-- Shifting gears -->
+<div class="card h-100 shadow">
+<img src="https://th.bing.com/th/id/OIP.HcBaKUYMSrS50l5WOMiigwAAAA?w=169&h=115&c=7&r=0&o=7&pid=1.7&rm=3"
+     class="card-img-top project-img" alt="Shifting gears">
+<div class="card-body">
+<h5 class="card-title">Shifting gears</h5>
+<p class="text-muted small">Built with HTML & CSS</p>
+</div>
+<div class="card-footer bg-white border-0 d-flex justify-content-between">
+<a href="#" class="btn btn-primary btn-sm">View Website</a>
+<a href="#" class="btn btn-outline-dark btn-sm" target="_blank">&lt;/&gt;</a>
+</div>
+</div>
+
+<!-- KFC -->
+<div class="card h-100 shadow">
+<img src="https://www.bing.com/th/id/OIP.3aTbzvesZUuZApx_J0_IIQHaEK?w=313&h=211&c=8&rs=1&qlt=90&o=6&pid=3.1&rm=2"
+     class="card-img-top project-img" alt="KFC Logo">
+<div class="card-body">
+<h5 class="card-title">KFC</h5>
+<p class="text-muted small">Built with HTML & CSS</p>
+</div>
+<div class="card-footer bg-white border-0 d-flex justify-content-between">
+<a href="#" class="btn btn-primary btn-sm">View Website</a>
+<a href="#" class="btn btn-outline-dark btn-sm" target="_blank">&lt;/&gt;</a>
+</div>
+</div>
+
+</div> 
+</div> 
+</body>
+</html>
